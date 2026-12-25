@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:24:00Z",
+ "updated": "2026-12-25T08:58:00Z",
  "place": {
   "name": "Ура-Губа",
   "lat": 69.288,
@@ -15,11 +15,11 @@
  "kp": [
   [
    "2026-12-25T00",
-   4.67
+   3.33
   ],
   [
    "2026-12-25T03",
-   4.33
+   2.67
   ],
   [
    "2026-12-25T06",
@@ -79,7 +79,7 @@
   ],
   [
    "2026-12-27T00",
-   2.67
+   2.0
   ],
   [
    "2026-12-27T03",
@@ -87,23 +87,23 @@
   ],
   [
    "2026-12-27T06",
-   2.33
+   1.67
   ],
   [
    "2026-12-27T09",
-   2.0
+   0.67
   ],
   [
    "2026-12-27T12",
-   1.67
+   0.67
   ],
   [
    "2026-12-27T15",
-   1.67
+   1.0
   ],
   [
    "2026-12-27T18",
-   2.33
+   3.67
   ],
   [
    "2026-12-27T21",
@@ -116,520 +116,510 @@
  ],
  "hourly": [
   [
-   "2026-12-25T01",
-   -3.5,
-   100,
-   2.1
-  ],
-  [
-   "2026-12-25T02",
-   -3.6,
-   99,
-   2.4
-  ],
-  [
-   "2026-12-25T03",
-   -4.1,
-   98,
-   2.3
-  ],
-  [
-   "2026-12-25T04",
-   -4.2,
-   100,
-   2.1
-  ],
-  [
-   "2026-12-25T05",
-   -4.3,
-   97,
-   1.7
-  ],
-  [
-   "2026-12-25T06",
-   -5.4,
-   89,
-   1.9
-  ],
-  [
-   "2026-12-25T07",
-   -6.8,
-   86,
-   2.3
-  ],
-  [
    "2026-12-25T08",
-   -6.3,
-   98,
-   2.8
+   -7.2,
+   99,
+   2.3
   ],
   [
    "2026-12-25T09",
-   -5.8,
-   98,
-   2.2
+   -7.0,
+   96,
+   1.6
   ],
   [
    "2026-12-25T10",
-   -6.0,
-   99,
-   1.7
+   -6.9,
+   98,
+   1.3
   ],
   [
    "2026-12-25T11",
-   -6.0,
-   89,
-   1.8
-  ],
-  [
-   "2026-12-25T12",
-   -6.1,
-   92,
+   -6.2,
+   98,
    1.5
   ],
   [
+   "2026-12-25T12",
+   -5.5,
+   98,
+   1.6
+  ],
+  [
    "2026-12-25T13",
-   -6.0,
-   80,
-   2.0
+   -4.9,
+   92,
+   2.2
   ],
   [
    "2026-12-25T14",
-   -5.9,
-   87,
-   2.6
+   -4.3,
+   97,
+   2.9
   ],
   [
    "2026-12-25T15",
-   -5.6,
-   81,
-   3.0
+   -3.7,
+   86,
+   3.1
   ],
   [
    "2026-12-25T16",
-   -6.2,
-   82,
-   2.8
+   -4.1,
+   58,
+   3.0
   ],
   [
    "2026-12-25T17",
-   -6.6,
+   -6.1,
    89,
-   2.6
+   2.7
   ],
   [
    "2026-12-25T18",
-   -7.1,
-   24,
+   -7.6,
+   77,
    2.8
   ],
   [
    "2026-12-25T19",
-   -7.5,
-   60,
-   2.4
+   -7.3,
+   94,
+   1.9
   ],
   [
    "2026-12-25T20",
-   -6.2,
-   98,
-   3.2
+   -5.4,
+   90,
+   3.6
   ],
   [
    "2026-12-25T21",
-   -3.9,
+   -3.3,
    100,
-   4.3
+   4.0
   ],
   [
    "2026-12-25T22",
-   -3.1,
+   -2.3,
    100,
-   4.1
+   5.0
   ],
   [
    "2026-12-25T23",
-   -2.8,
+   -2.0,
    100,
-   4.3
+   5.2
   ],
   [
    "2026-12-26T00",
-   -2.4,
+   -1.8,
    100,
-   5.3
+   5.4
   ],
   [
    "2026-12-26T01",
-   -2.0,
+   -1.5,
    100,
-   5.1
+   5.0
   ],
   [
    "2026-12-26T02",
-   -1.6,
+   -1.5,
    100,
-   4.6
+   4.5
   ],
   [
    "2026-12-26T03",
    -1.4,
    100,
-   3.9
+   4.4
   ],
   [
    "2026-12-26T04",
-   -1.2,
+   -1.4,
    100,
-   3.9
+   4.2
   ],
   [
    "2026-12-26T05",
-   -1.1,
+   -1.3,
    100,
-   4.6
+   4.3
   ],
   [
    "2026-12-26T06",
    -1.0,
    100,
-   4.9
+   4.7
   ],
   [
    "2026-12-26T07",
-   -0.9,
+   -0.7,
    100,
    5.2
   ],
   [
    "2026-12-26T08",
-   -0.8,
+   -0.6,
    100,
-   5.0
+   5.1
   ],
   [
    "2026-12-26T09",
-   -1.0,
+   -0.7,
    100,
-   4.6
+   5.1
   ],
   [
    "2026-12-26T10",
-   -1.1,
-   100,
-   4.6
+   -1.0,
+   97,
+   4.5
   ],
   [
    "2026-12-26T11",
    -1.3,
-   100,
-   4.6
+   99,
+   4.0
   ],
   [
    "2026-12-26T12",
-   -1.1,
-   99,
-   4.6
+   -1.2,
+   100,
+   4.1
   ],
   [
    "2026-12-26T13",
-   -1.4,
-   98,
-   4.2
+   -1.2,
+   100,
+   3.4
   ],
   [
    "2026-12-26T14",
-   -1.5,
-   98,
-   5.2
+   -1.3,
+   100,
+   3.5
   ],
   [
    "2026-12-26T15",
-   -1.4,
-   90,
-   6.6
+   -1.1,
+   99,
+   5.3
   ],
   [
    "2026-12-26T16",
-   -1.6,
-   82,
-   6.3
+   -1.3,
+   96,
+   5.2
   ],
   [
    "2026-12-26T17",
-   -1.6,
-   85,
-   6.8
+   -1.4,
+   97,
+   5.4
   ],
   [
    "2026-12-26T18",
-   -1.8,
-   73,
-   6.7
+   -1.6,
+   97,
+   5.8
   ],
   [
    "2026-12-26T19",
-   -2.2,
-   62,
-   7.2
+   -1.7,
+   92,
+   5.8
   ],
   [
    "2026-12-26T20",
-   -2.2,
-   61,
-   6.7
+   -1.9,
+   58,
+   5.7
   ],
   [
    "2026-12-26T21",
-   -2.3,
-   41,
-   5.7
-  ],
-  [
-   "2026-12-26T22",
-   -2.4,
-   35,
-   5.7
-  ],
-  [
-   "2026-12-26T23",
-   -2.6,
-   35,
-   4.8
-  ],
-  [
-   "2026-12-27T00",
-   -2.5,
-   50,
-   4.9
-  ],
-  [
-   "2026-12-27T01",
-   -3.5,
-   54,
-   2.1
-  ],
-  [
-   "2026-12-27T02",
-   -4.5,
-   56,
-   2.1
-  ],
-  [
-   "2026-12-27T03",
-   -4.9,
-   65,
-   2.0
-  ],
-  [
-   "2026-12-27T04",
-   -5.0,
-   64,
-   1.7
-  ],
-  [
-   "2026-12-27T05",
-   -4.5,
-   94,
-   1.9
-  ],
-  [
-   "2026-12-27T06",
-   -4.2,
-   96,
-   2.2
-  ],
-  [
-   "2026-12-27T12",
-   0.1,
-   100,
+   -2.1,
+   30,
    4.5
   ],
   [
-   "2026-12-27T18",
-   -0.2,
+   "2026-12-26T22",
+   -3.0,
+   33,
+   3.4
+  ],
+  [
+   "2026-12-26T23",
+   -4.3,
+   34,
+   3.0
+  ],
+  [
+   "2026-12-27T00",
+   -4.6,
+   78,
+   2.8
+  ],
+  [
+   "2026-12-27T01",
+   -3.9,
+   98,
+   2.9
+  ],
+  [
+   "2026-12-27T02",
+   -3.5,
+   88,
+   3.1
+  ],
+  [
+   "2026-12-27T03",
+   -3.6,
+   42,
+   3.4
+  ],
+  [
+   "2026-12-27T04",
+   -4.6,
+   77,
+   1.4
+  ],
+  [
+   "2026-12-27T05",
+   -4.4,
+   96,
+   1.7
+  ],
+  [
+   "2026-12-27T06",
+   -3.8,
+   90,
+   1.1
+  ],
+  [
+   "2026-12-27T07",
+   -3.8,
+   84,
+   1.6
+  ],
+  [
+   "2026-12-27T08",
+   -4.7,
+   51,
+   2.3
+  ],
+  [
+   "2026-12-27T09",
+   -5.2,
+   42,
+   1.6
+  ],
+  [
+   "2026-12-27T10",
+   -5.8,
+   91,
+   0.7
+  ],
+  [
+   "2026-12-27T11",
+   -6.2,
    100,
-   4.6
+   0.7
+  ],
+  [
+   "2026-12-27T12",
+   -5.4,
+   100,
+   0.6
+  ],
+  [
+   "2026-12-27T18",
+   1.3,
+   100,
+   8.1
   ],
   [
    "2026-12-28T00",
-   -0.7,
+   1.3,
    100,
-   5.5
+   9.3
   ],
   [
    "2026-12-28T06",
-   -1.2,
-   98,
-   7.8
+   -0.3,
+   97,
+   10.5
   ],
   [
    "2026-12-28T12",
-   -1.7,
-   98,
-   8.7
+   -0.4,
+   89,
+   11.1
   ],
   [
    "2026-12-28T18",
-   -3.5,
-   94,
-   7.8
+   -1.7,
+   99,
+   10.0
   ],
   [
    "2026-12-29T00",
-   -2.1,
-   99,
-   5.5
+   -1.5,
+   98,
+   6.8
   ],
   [
    "2026-12-29T06",
    -2.0,
    99,
-   4.8
+   5.1
   ],
   [
    "2026-12-29T12",
-   -1.1,
+   -1.6,
    99,
    4.6
   ],
   [
    "2026-12-29T18",
-   -1.5,
-   100,
-   4.2
+   -3.0,
+   99,
+   4.1
   ],
   [
    "2026-12-30T00",
-   -2.3,
-   100,
-   4.2
+   -3.9,
+   99,
+   4.1
   ],
   [
    "2026-12-30T06",
-   -2.8,
-   98,
-   4.5
-  ],
-  [
-   "2026-12-30T12",
-   -4.0,
-   98,
-   4.6
-  ],
-  [
-   "2026-12-30T18",
-   -3.8,
-   98,
-   4.7
-  ],
-  [
-   "2026-12-31T00",
    -4.2,
-   98,
-   4.5
-  ],
-  [
-   "2026-12-31T06",
-   -4.5,
-   98,
+   100,
    4.4
   ],
   [
-   "2026-12-31T12",
-   -4.3,
+   "2026-12-30T12",
+   -3.2,
+   99,
+   4.9
+  ],
+  [
+   "2026-12-30T18",
+   -3.3,
    98,
-   4.3
+   5.3
+  ],
+  [
+   "2026-12-31T00",
+   -3.7,
+   98,
+   5.3
+  ],
+  [
+   "2026-12-31T06",
+   -4.8,
+   96,
+   4.9
+  ],
+  [
+   "2026-12-31T12",
+   -4.5,
+   97,
+   4.7
   ],
   [
    "2026-12-31T18",
+   -5.7,
+   96,
+   4.7
+  ],
+  [
+   "2027-01-01T00",
+   -4.7,
+   98,
+   4.8
+  ],
+  [
+   "2027-01-01T06",
    -5.2,
-   99,
-   4.2
+   98,
+   4.7
   ]
  ],
  "tickets": {
   "2026-12-26": {
    "rt": {
-    "price": 10040,
-    "flight": "5N 517",
-    "dep": "2026-12-26T15:40:00+03:00",
+    "price": 7240,
+    "flight": "5N 520",
+    "dep": "2026-12-26T20:30:00+03:00",
     "ret": "2026-12-27T23:15:00+03:00",
     "transfers": 0,
     "rtransfers": 0,
-    "link": "https://www.aviasales.ru/search/LED2612MMK27121?t=5N17982996001798307100000125LEDMMK17984133001798420800000125MMKLED_de774d035af536e22f627d98892a76b5_10040&search_date=25122026&expected_price_uuid=01a2aab5-bf35-8030-679f-356de69d65e2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=qdr8tRHndqT9zii8ARIizg&expected_price_source=share&expected_price_currency=rub&expected_price=10040"
+    "link": "https://www.aviasales.ru/search/LED2612MMK27121?t=5N17983170001798324500000125LEDMMK17984133001798420800000125MMKLED_40279250e723990c78f4d31dc5df3e6f_7240&search_date=25122026&expected_price_uuid=01a2ac15-6b09-8030-6b70-8318a8171131&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=_7fm6fg7PRPz-DyLr_1raA&expected_price_source=share&expected_price_currency=rub&expected_price=7240"
    },
    "rt_options": [
     {
-     "price": 10040,
-     "flight": "5N 517",
-     "dep": "2026-12-26T15:40:00+03:00",
+     "price": 7240,
+     "flight": "5N 520",
+     "dep": "2026-12-26T20:30:00+03:00",
      "ret": "2026-12-27T23:15:00+03:00",
      "transfers": 0,
      "rtransfers": 0,
-     "link": "https://www.aviasales.ru/search/LED2612MMK27121?t=5N17982996001798307100000125LEDMMK17984133001798420800000125MMKLED_de774d035af536e22f627d98892a76b5_10040&search_date=25122026&expected_price_uuid=01a2aab5-bf35-8030-679f-356de69d65e2&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=qdr8tRHndqT9zii8ARIizg&expected_price_source=share&expected_price_currency=rub&expected_price=10040",
+     "link": "https://www.aviasales.ru/search/LED2612MMK27121?t=5N17983170001798324500000125LEDMMK17984133001798420800000125MMKLED_40279250e723990c78f4d31dc5df3e6f_7240&search_date=25122026&expected_price_uuid=01a2ac15-6b09-8030-6b70-8318a8171131&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=_7fm6fg7PRPz-DyLr_1raA&expected_price_source=share&expected_price_currency=rub&expected_price=7240",
      "airline": "5N"
     }
    ],
    "out": {
-    "price": 5920,
-    "flight": "5N 517",
-    "dep": "2026-12-26T15:40:00+03:00",
+    "price": 4120,
+    "flight": "5N 520",
+    "dep": "2026-12-26T20:30:00+03:00",
     "ret": null,
     "transfers": 0,
     "rtransfers": 0,
-    "link": "https://www.aviasales.ru/search/LED2612MMK1?t=5N17982996001798307100000125LEDMMK_0781375e12e423c5b30e8b706bd3fea0_5920&search_date=25122026&expected_price_uuid=01a2aa9c-e38a-8031-6a8a-515677e64162&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=aJT2zQvelshhX4LCcEoHmw&expected_price_source=share&expected_price_currency=rub&expected_price=5920"
+    "link": "https://www.aviasales.ru/search/LED2612MMK1?t=5N17983170001798324500000125LEDMMK_4d411bf90dd507011476fd67473f3e54_4120&search_date=25122026&expected_price_uuid=01a2ac6b-0a78-8030-ed61-5663835c1dfb&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=_CMThxXNKC7fRCM17sM06A&expected_price_source=share&expected_price_currency=rub&expected_price=4120"
    },
    "back": {
-    "price": 4120,
+    "price": 3120,
     "flight": "5N 519",
     "dep": "2026-12-27T23:15:00+03:00",
     "ret": null,
     "transfers": 0,
     "rtransfers": 0,
-    "link": "https://www.aviasales.ru/search/MMK2712LED1?t=5N17984133001798420800000125MMKLED_6371f71499af7cb4b654628d0fbb75fc_4120&search_date=25122026&expected_price_uuid=01a2aa97-da90-8030-2efe-f95754041105&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=S6-nQ-dDxnTU1puujiu9ZQ&expected_price_source=share&expected_price_currency=rub&expected_price=4120"
+    "link": "https://www.aviasales.ru/search/MMK2712LED1?t=5N17984133001798420800000125MMKLED_6371f71499af7cb4b654628d0fbb75fc_3120&search_date=25122026&expected_price_uuid=01a2ac3f-36a2-8030-e311-404b8eaf73c4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=S6-nQ-dDxnTU1puujiu9ZQ&expected_price_source=share&expected_price_currency=rub&expected_price=3120"
    }
   },
   "2026-12-27": {
    "rt": {
-    "price": 11040,
-    "flight": "5N 507",
-    "dep": "2026-12-27T09:55:00+03:00",
+    "price": 10540,
+    "flight": "5N 517",
+    "dep": "2026-12-27T14:00:00+03:00",
     "ret": "2026-12-28T23:15:00+03:00",
     "transfers": 0,
     "rtransfers": 0,
-    "link": "https://www.aviasales.ru/search/LED2712MMK28121?t=5N17983653001798372800000125LEDMMK17984997001798507200000125MMKLED_7f66db4354a3bee811c815aaede3e05e_11040&search_date=24122026&expected_price_uuid=01a2a99f-2432-8030-e85e-082b42d210d0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=a0K4CiRooQEH32QMqu1OUg&expected_price_source=share&expected_price_currency=rub&expected_price=11040"
+    "link": "https://www.aviasales.ru/search/LED2712MMK28121?t=5N17983800001798387500000125LEDMMK17984997001798507200000125MMKLED_9fa878317559b038a39e56e7ce3bddd7_10540&search_date=25122026&expected_price_uuid=01a2ac18-0176-8031-66aa-0778aadfb224&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pJulPDyVc74ZGUzOVccO8Q&expected_price_source=share&expected_price_currency=rub&expected_price=10540"
    },
    "rt_options": [
     {
-     "price": 11040,
-     "flight": "5N 507",
-     "dep": "2026-12-27T09:55:00+03:00",
+     "price": 10540,
+     "flight": "5N 517",
+     "dep": "2026-12-27T14:00:00+03:00",
      "ret": "2026-12-28T23:15:00+03:00",
      "transfers": 0,
      "rtransfers": 0,
-     "link": "https://www.aviasales.ru/search/LED2712MMK28121?t=5N17983653001798372800000125LEDMMK17984997001798507200000125MMKLED_7f66db4354a3bee811c815aaede3e05e_11040&search_date=24122026&expected_price_uuid=01a2a99f-2432-8030-e85e-082b42d210d0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=a0K4CiRooQEH32QMqu1OUg&expected_price_source=share&expected_price_currency=rub&expected_price=11040",
+     "link": "https://www.aviasales.ru/search/LED2712MMK28121?t=5N17983800001798387500000125LEDMMK17984997001798507200000125MMKLED_9fa878317559b038a39e56e7ce3bddd7_10540&search_date=25122026&expected_price_uuid=01a2ac18-0176-8031-66aa-0778aadfb224&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=pJulPDyVc74ZGUzOVccO8Q&expected_price_source=share&expected_price_currency=rub&expected_price=10540",
      "airline": "5N"
-    },
-    {
-     "price": 14005,
-     "flight": "FV 6343",
-     "dep": "2026-12-27T09:10:00+03:00",
-     "ret": "2026-12-28T17:40:00+03:00",
-     "transfers": 0,
-     "rtransfers": 0,
-     "link": "https://www.aviasales.ru/search/LED2712MMK28121?t=SU17983626001798370100000125LEDMMK17984796001798486500000115MMKLED_ef775bb9326e32ed12f9ead0cb0d77fe_14005&search_date=24122026&expected_price_uuid=01a2a99f-2432-8030-e85e-082b42d210d0&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=BH4pz6QJDti4eOYAKHlLBw&expected_price_source=share&expected_price_currency=rub&expected_price=14005",
-     "airline": "FV"
     }
    ],
    "out": {
-    "price": 5920,
+    "price": 5120,
     "flight": "5N 507",
     "dep": "2026-12-27T09:55:00+03:00",
     "ret": null,
     "transfers": 0,
     "rtransfers": 0,
-    "link": "https://www.aviasales.ru/search/LED2712MMK1?t=5N17983653001798372800000125LEDMMK_e3e924caebd64fdba1d879fedcd00926_5920&search_date=25122026&expected_price_uuid=01a2aa98-1c65-8030-a2df-e73abac6c8b4&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=dwkg2qJAaYXf1-dr5_gZxA&expected_price_source=share&expected_price_currency=rub&expected_price=5920"
+    "link": "https://www.aviasales.ru/search/LED2712MMK1?t=5N17983653001798372800000125LEDMMK_e3e924caebd64fdba1d879fedcd00926_5120&search_date=25122026&expected_price_uuid=01a2ac6b-41d3-8030-2c30-db6228021cdf&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=dwkg2qJAaYXf1-dr5_gZxA&expected_price_source=share&expected_price_currency=rub&expected_price=5120"
    },
    "back": {
     "price": 5120,
@@ -638,71 +628,71 @@
     "ret": null,
     "transfers": 0,
     "rtransfers": 0,
-    "link": "https://www.aviasales.ru/search/MMK2812LED1?t=5N17984997001798507200000125MMKLED_47cf81563614a044ba6167b8f58e9cc7_5120&search_date=25122026&expected_price_uuid=01a2aab2-b2ea-8030-aa2c-c7a3fe412533&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=S6-nQ-dDxnTU1puujiu9ZQ&expected_price_source=share&expected_price_currency=rub&expected_price=5120"
+    "link": "https://www.aviasales.ru/search/MMK2812LED1?t=5N17984997001798507200000125MMKLED_47cf81563614a044ba6167b8f58e9cc7_5120&search_date=25122026&expected_price_uuid=01a2ac68-d7b7-8031-25c3-c87f3a0fba5c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=S6-nQ-dDxnTU1puujiu9ZQ&expected_price_source=share&expected_price_currency=rub&expected_price=5120"
    }
   },
   "2026-12-28": {
    "rt": {
-    "price": 12827,
-    "flight": "FV 6341",
-    "dep": "2026-12-28T12:15:00+03:00",
-    "ret": "2026-12-29T17:40:00+03:00",
+    "price": 11640,
+    "flight": "5N 507",
+    "dep": "2026-12-28T09:55:00+03:00",
+    "ret": "2026-12-29T22:55:00+03:00",
     "transfers": 0,
     "rtransfers": 0,
-    "link": "https://www.aviasales.ru/search/LED2812MMK29121?t=SU17984601001798467600000125LEDMMK17985660001798572900000115MMKLED_d3e68b49001e3efb8f209fbe76e5666c_12827&search_date=24122026&expected_price_uuid=01a2a977-2a86-8030-6e6c-3a2ed08da9ad&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=60nXFQlQEzA95EJWZa1IEg&expected_price_source=share&expected_price_currency=rub&expected_price=12827"
+    "link": "https://www.aviasales.ru/search/LED2812MMK29121?t=5N17984517001798459200000125LEDMMK17985849001798592400000125MMKLED_dd895956de9ae7aa78052b6c641954aa_11640&search_date=25122026&expected_price_uuid=01a2ac60-7556-8030-ea57-417045c2f3f6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=oihQEXzCf6aTV9Lp6wLmEA&expected_price_source=share&expected_price_currency=rub&expected_price=11640"
    },
    "rt_options": [
     {
-     "price": 12827,
-     "flight": "FV 6341",
-     "dep": "2026-12-28T12:15:00+03:00",
-     "ret": "2026-12-29T17:40:00+03:00",
-     "transfers": 0,
-     "rtransfers": 0,
-     "link": "https://www.aviasales.ru/search/LED2812MMK29121?t=SU17984601001798467600000125LEDMMK17985660001798572900000115MMKLED_d3e68b49001e3efb8f209fbe76e5666c_12827&search_date=24122026&expected_price_uuid=01a2a977-2a86-8030-6e6c-3a2ed08da9ad&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=60nXFQlQEzA95EJWZa1IEg&expected_price_source=share&expected_price_currency=rub&expected_price=12827",
-     "airline": "FV"
-    },
-    {
-     "price": 14357,
-     "flight": "EO 2293",
-     "dep": "2026-12-28T09:00:00+03:00",
-     "ret": "2026-12-29T22:55:00+03:00",
-     "transfers": 0,
-     "rtransfers": 0,
-     "link": "https://www.aviasales.ru/search/LED2812MMK29121?t=5N17984484001798455600000120LEDMMK17985849001798592400000125MMKLED_9a7cc3e4917c47e897707da8401bd72f_14357&search_date=24122026&expected_price_uuid=01a2a977-2a86-8030-6e6c-3a2ed08da9ad&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6v_vf1jp1JrTGj9KNVfZ1A&expected_price_source=share&expected_price_currency=rub&expected_price=14357",
-     "airline": "EO"
-    },
-    {
-     "price": 17310,
+     "price": 11640,
      "flight": "5N 507",
      "dep": "2026-12-28T09:55:00+03:00",
      "ret": "2026-12-29T22:55:00+03:00",
      "transfers": 0,
      "rtransfers": 0,
-     "link": "https://www.aviasales.ru/search/LED2812MMK29121?t=5N17984517001798459200000125LEDMMK17985849001798592400000125MMKLED_dd895956de9ae7aa78052b6c641954aa_17310&search_date=24122026&expected_price_uuid=01a2a977-2a86-8030-6e6c-3a2ed08da9ad&static_fare_key=TY%7CP1%7CH1%7CL1_1_10%7CCH1%7CR0%7CTBC1&itinerary_key=oihQEXzCf6aTV9Lp6wLmEA&expected_price_source=share&expected_price_currency=rub&expected_price=17310",
+     "link": "https://www.aviasales.ru/search/LED2812MMK29121?t=5N17984517001798459200000125LEDMMK17985849001798592400000125MMKLED_dd895956de9ae7aa78052b6c641954aa_11640&search_date=25122026&expected_price_uuid=01a2ac60-7556-8030-ea57-417045c2f3f6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=oihQEXzCf6aTV9Lp6wLmEA&expected_price_source=share&expected_price_currency=rub&expected_price=11640",
      "airline": "5N"
+    },
+    {
+     "price": 11750,
+     "flight": "EO 2293",
+     "dep": "2026-12-28T09:00:00+03:00",
+     "ret": "2026-12-29T22:55:00+03:00",
+     "transfers": 0,
+     "rtransfers": 0,
+     "link": "https://www.aviasales.ru/search/LED2812MMK29121?t=5N17984484001798455600000120LEDMMK17985849001798592400000125MMKLED_9a7cc3e4917c47e897707da8401bd72f_11750&search_date=25122026&expected_price_uuid=01a2ac60-7556-8030-ea57-417045c2f3f6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=6v_vf1jp1JrTGj9KNVfZ1A&expected_price_source=share&expected_price_currency=rub&expected_price=11750",
+     "airline": "EO"
+    },
+    {
+     "price": 14866,
+     "flight": "FV 6395",
+     "dep": "2026-12-28T16:20:00+03:00",
+     "ret": "2026-12-29T17:40:00+03:00",
+     "transfers": 0,
+     "rtransfers": 0,
+     "link": "https://www.aviasales.ru/search/LED2812MMK29121?t=SU17984748001798482300000125LEDMMK17985660001798572900000115MMKLED_9388bff1f00e461baf08ce684f68f5b5_14866&search_date=25122026&expected_price_uuid=01a2ac60-7556-8030-ea57-417045c2f3f6&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=rHpm5O5IiJKtNz0zn9KeRg&expected_price_source=share&expected_price_currency=rub&expected_price=14866",
+     "airline": "FV"
     }
    ],
    "out": {
-    "price": 7359,
-    "flight": "FV 6395",
-    "dep": "2026-12-28T16:20:00+03:00",
+    "price": 6520,
+    "flight": "5N 507",
+    "dep": "2026-12-28T09:55:00+03:00",
     "ret": null,
     "transfers": 0,
     "rtransfers": 0,
-    "link": "https://www.aviasales.ru/search/LED2812MMK1?t=SU17984748001798482300000125LEDMMK_c551b201cec6c60967a47321abf66992_7359&search_date=25122026&expected_price_uuid=01a2aa91-e358-8031-63a4-6b121251db00&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=K4PegK6vTBkLqMMSGGXMRw&expected_price_source=share&expected_price_currency=rub&expected_price=7359"
+    "link": "https://www.aviasales.ru/search/LED2812MMK1?t=5N17984517001798459200000125LEDMMK_45ff15dff103a0a8d9ecbe7e7fc85119_6520&search_date=25122026&expected_price_uuid=01a2ac61-6a10-8031-6ae1-45d8507f107a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=dwkg2qJAaYXf1-dr5_gZxA&expected_price_source=share&expected_price_currency=rub&expected_price=6520"
    },
    "back": {
-    "price": 5920,
-    "flight": "5N 508",
-    "dep": "2026-12-29T12:40:00+03:00",
+    "price": 5120,
+    "flight": "5N 519",
+    "dep": "2026-12-29T22:55:00+03:00",
     "ret": null,
     "transfers": 0,
     "rtransfers": 0,
-    "link": "https://www.aviasales.ru/search/MMK2912LED1?t=5N17985480001798555500000125MMKLED_e3088fc9994ac0fe7155cdaaae7220d7_5920&search_date=25122026&expected_price_uuid=01a2aa81-f062-8030-a0cb-890e6952d008&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=BRytjYHtobW9uo9y6Ip2cw&expected_price_source=share&expected_price_currency=rub&expected_price=5920"
+    "link": "https://www.aviasales.ru/search/MMK2912LED1?t=5N17985849001798592400000125MMKLED_6e71b6918a8c4b9664c3c74002dba40d_5120&search_date=25122026&expected_price_uuid=01a2ac63-57c5-8030-a614-fc1d5aee33cd&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=JfgyUrHm2dflxs-TKNG9cQ&expected_price_source=share&expected_price_currency=rub&expected_price=5120"
    }
   },
-  "checked": "2026-12-25 04:24",
+  "checked": "2026-12-25 11:58",
   "note": "Только прямые рейсы: самые дешёвые билеты, которые пользователи Авиасейлса находили за последние 2–7 дней. При покупке цена может отличаться."
  },
  "errors": [],
@@ -734,107 +724,107 @@
   },
   "2026-12-25T05": {
    "ecmwf": 100,
-   "icon": 100,
+   "icon": 99,
    "gfs": 100
   },
   "2026-12-25T06": {
    "ecmwf": 100,
-   "icon": 100,
+   "icon": 98,
    "gfs": 100
   },
   "2026-12-25T07": {
    "ecmwf": 100,
-   "icon": 100,
-   "gfs": 100
+   "icon": 97,
+   "gfs": 80
   },
   "2026-12-25T08": {
    "ecmwf": 100,
-   "icon": 99,
+   "icon": 94,
    "gfs": 100
   },
   "2026-12-25T09": {
    "ecmwf": 100,
-   "icon": 91,
+   "icon": 93,
    "gfs": 100
   },
   "2026-12-25T10": {
    "ecmwf": 100,
-   "icon": 90,
-   "gfs": 92
+   "icon": 91,
+   "gfs": 98
   },
   "2026-12-25T11": {
    "ecmwf": 100,
-   "icon": 90,
+   "icon": 89,
    "gfs": 96
   },
   "2026-12-25T12": {
    "ecmwf": 100,
-   "icon": 89,
-   "gfs": 77
+   "icon": 95,
+   "gfs": 92
   },
   "2026-12-25T13": {
-   "ecmwf": 73,
-   "icon": 96,
-   "gfs": 87
+   "ecmwf": 100,
+   "icon": 97,
+   "gfs": 75
   },
   "2026-12-25T14": {
-   "ecmwf": 38,
-   "icon": 89,
+   "ecmwf": 99,
+   "icon": 93,
    "gfs": 100
   },
   "2026-12-25T15": {
-   "ecmwf": 20,
-   "icon": 94,
-   "gfs": 100
+   "ecmwf": 98,
+   "icon": 99,
+   "gfs": 90
   },
   "2026-12-25T16": {
-   "ecmwf": 38,
-   "icon": 91,
-   "gfs": 99
+   "ecmwf": 96,
+   "icon": 94,
+   "gfs": 86
   },
   "2026-12-25T17": {
-   "ecmwf": 73,
-   "icon": 98,
-   "gfs": 100
+   "ecmwf": 94,
+   "icon": 100,
+   "gfs": 89
   },
   "2026-12-25T18": {
-   "ecmwf": 100,
-   "icon": 98,
-   "gfs": 92
+   "ecmwf": 92,
+   "icon": 100,
+   "gfs": 93
   },
   "2026-12-25T19": {
-   "ecmwf": 100,
+   "ecmwf": 92,
    "icon": 100,
    "gfs": 100
   },
   "2026-12-25T20": {
-   "ecmwf": 100,
-   "icon": 100,
+   "ecmwf": 93,
+   "icon": 97,
    "gfs": 100
   },
   "2026-12-25T21": {
-   "ecmwf": 100,
+   "ecmwf": 94,
    "icon": 100,
-   "gfs": 100
+   "gfs": 91
   },
   "2026-12-25T22": {
-   "ecmwf": 100,
+   "ecmwf": 96,
    "icon": 100,
    "gfs": 100
   },
   "2026-12-25T23": {
-   "ecmwf": 100,
+   "ecmwf": 98,
    "icon": 100,
    "gfs": 100
   },
   "2026-12-26T00": {
    "ecmwf": 100,
-   "icon": 100,
+   "icon": 99,
    "gfs": 100
   },
   "2026-12-26T01": {
    "ecmwf": 100,
-   "icon": 100,
+   "icon": 95,
    "gfs": 100
   },
   "2026-12-26T02": {
@@ -854,17 +844,17 @@
   },
   "2026-12-26T05": {
    "ecmwf": 100,
-   "icon": 87,
+   "icon": 100,
    "gfs": 100
   },
   "2026-12-26T06": {
    "ecmwf": 100,
-   "icon": 86,
+   "icon": 100,
    "gfs": 100
   },
   "2026-12-26T07": {
    "ecmwf": 100,
-   "icon": 95,
+   "icon": 100,
    "gfs": 100
   },
   "2026-12-26T08": {
@@ -884,22 +874,22 @@
   },
   "2026-12-26T11": {
    "ecmwf": 100,
-   "icon": 92,
+   "icon": 99,
    "gfs": 100
   },
   "2026-12-26T12": {
    "ecmwf": 100,
-   "icon": 100,
+   "icon": 97,
    "gfs": 100
   },
   "2026-12-26T13": {
    "ecmwf": 100,
-   "icon": 100,
+   "icon": 97,
    "gfs": 100
   },
   "2026-12-26T14": {
    "ecmwf": 100,
-   "icon": 99,
+   "icon": 100,
    "gfs": 100
   },
   "2026-12-26T15": {
@@ -909,92 +899,92 @@
   },
   "2026-12-26T16": {
    "ecmwf": 100,
-   "icon": 100,
-   "gfs": 79
+   "icon": 95,
+   "gfs": 100
   },
   "2026-12-26T17": {
-   "ecmwf": 100,
-   "icon": 100,
-   "gfs": 100
-  },
-  "2026-12-26T18": {
-   "ecmwf": 100,
-   "icon": 100,
-   "gfs": 100
-  },
-  "2026-12-26T19": {
-   "ecmwf": 100,
-   "icon": 100,
-   "gfs": 100
-  },
-  "2026-12-26T20": {
-   "ecmwf": 100,
-   "icon": 100,
-   "gfs": 100
-  },
-  "2026-12-26T21": {
-   "ecmwf": 100,
-   "icon": 100,
-   "gfs": 33
-  },
-  "2026-12-26T22": {
-   "ecmwf": 98,
-   "icon": 100,
-   "gfs": 19
-  },
-  "2026-12-26T23": {
-   "ecmwf": 95,
-   "icon": 99,
-   "gfs": 72
-  },
-  "2026-12-27T00": {
-   "ecmwf": 94,
-   "icon": 84,
-   "gfs": 89
-  },
-  "2026-12-27T01": {
-   "ecmwf": 95,
-   "icon": 93,
-   "gfs": 83
-  },
-  "2026-12-27T02": {
-   "ecmwf": 96,
-   "icon": 89,
-   "gfs": 98
-  },
-  "2026-12-27T03": {
-   "ecmwf": 98,
-   "icon": 76,
-   "gfs": 90
-  },
-  "2026-12-27T04": {
-   "ecmwf": 99,
-   "icon": 74,
-   "gfs": 37
-  },
-  "2026-12-27T05": {
-   "ecmwf": 100,
-   "icon": 91,
-   "gfs": 82
-  },
-  "2026-12-27T06": {
-   "ecmwf": 100,
-   "icon": 89,
-   "gfs": 100
-  },
-  "2026-12-27T07": {
-   "ecmwf": 100,
-   "icon": 78,
-   "gfs": 100
-  },
-  "2026-12-27T08": {
    "ecmwf": 100,
    "icon": 94,
    "gfs": 100
   },
+  "2026-12-26T18": {
+   "ecmwf": 100,
+   "icon": 91,
+   "gfs": 100
+  },
+  "2026-12-26T19": {
+   "ecmwf": 100,
+   "icon": 97,
+   "gfs": 100
+  },
+  "2026-12-26T20": {
+   "ecmwf": 100,
+   "icon": 91,
+   "gfs": 100
+  },
+  "2026-12-26T21": {
+   "ecmwf": 100,
+   "icon": 85,
+   "gfs": 31
+  },
+  "2026-12-26T22": {
+   "ecmwf": 99,
+   "icon": 80,
+   "gfs": 92
+  },
+  "2026-12-26T23": {
+   "ecmwf": 98,
+   "icon": 82,
+   "gfs": 100
+  },
+  "2026-12-27T00": {
+   "ecmwf": 98,
+   "icon": 89,
+   "gfs": 97
+  },
+  "2026-12-27T01": {
+   "ecmwf": 98,
+   "icon": 96,
+   "gfs": 87
+  },
+  "2026-12-27T02": {
+   "ecmwf": 99,
+   "icon": 90,
+   "gfs": 53
+  },
+  "2026-12-27T03": {
+   "ecmwf": 100,
+   "icon": 100,
+   "gfs": 80
+  },
+  "2026-12-27T04": {
+   "ecmwf": 100,
+   "icon": 100,
+   "gfs": 58
+  },
+  "2026-12-27T05": {
+   "ecmwf": 100,
+   "icon": 97,
+   "gfs": 100
+  },
+  "2026-12-27T06": {
+   "ecmwf": 100,
+   "icon": 91,
+   "gfs": 100
+  },
+  "2026-12-27T07": {
+   "ecmwf": 100,
+   "icon": 97,
+   "gfs": 100
+  },
+  "2026-12-27T08": {
+   "ecmwf": 100,
+   "icon": 100,
+   "gfs": 100
+  },
   "2026-12-27T09": {
    "ecmwf": 100,
-   "icon": 88,
+   "icon": 100,
    "gfs": 100
   },
   "2026-12-27T10": {
@@ -1004,7 +994,7 @@
   },
   "2026-12-27T11": {
    "ecmwf": 100,
-   "icon": 99,
+   "icon": 100,
    "gfs": 100
   },
   "2026-12-27T12": {
@@ -1043,149 +1033,149 @@
    "gfs": 100
   },
   "2026-12-27T19": {
-   "ecmwf": 100,
+   "ecmwf": 99,
    "icon": 100,
    "gfs": 100
   },
   "2026-12-27T20": {
-   "ecmwf": 100,
+   "ecmwf": 98,
    "icon": 100,
    "gfs": 100
   },
   "2026-12-27T21": {
-   "ecmwf": 100,
+   "ecmwf": 95,
    "icon": 100,
    "gfs": 100
   },
   "2026-12-27T22": {
-   "ecmwf": 71,
+   "ecmwf": 89,
    "icon": 100,
    "gfs": 100
   },
   "2026-12-27T23": {
-   "ecmwf": 32,
+   "ecmwf": 81,
    "icon": 100,
    "gfs": 100
   },
   "2026-12-28T00": {
-   "ecmwf": 3,
-   "icon": 90,
+   "ecmwf": 78,
+   "icon": 100,
    "gfs": 100
   },
   "2026-12-28T01": {
-   "ecmwf": 0,
-   "icon": 90,
+   "ecmwf": 83,
+   "icon": 100,
    "gfs": 100
   },
   "2026-12-28T02": {
-   "ecmwf": 0,
-   "icon": 90,
+   "ecmwf": 91,
+   "icon": 100,
    "gfs": 100
   },
   "2026-12-28T03": {
-   "ecmwf": 0,
-   "icon": 90,
+   "ecmwf": 98,
+   "icon": 100,
    "gfs": 100
   },
   "2026-12-28T04": {
-   "ecmwf": 2,
-   "icon": 92,
+   "ecmwf": 100,
+   "icon": 100,
    "gfs": 100
   },
   "2026-12-28T05": {
-   "ecmwf": 6,
-   "icon": 93,
+   "ecmwf": 100,
+   "icon": 100,
    "gfs": 100
   },
   "2026-12-28T06": {
-   "ecmwf": 16,
-   "icon": 95,
+   "ecmwf": 100,
+   "icon": 94,
    "gfs": 100
   },
   "2026-12-28T07": {
-   "ecmwf": 39,
+   "ecmwf": 71,
    "icon": 94,
    "gfs": 100
   },
   "2026-12-28T08": {
-   "ecmwf": 69,
-   "icon": 92,
-   "gfs": 69
+   "ecmwf": 32,
+   "icon": 94,
+   "gfs": 89
   },
   "2026-12-28T09": {
-   "ecmwf": 91,
-   "icon": 91,
-   "gfs": 100
+   "ecmwf": 5,
+   "icon": 94,
+   "gfs": 69
   },
   "2026-12-28T10": {
-   "ecmwf": 99,
+   "ecmwf": 1,
    "icon": 91,
-   "gfs": 20
+   "gfs": 30
   },
   "2026-12-28T11": {
-   "ecmwf": 100,
-   "icon": 92,
-   "gfs": 64
+   "ecmwf": 9,
+   "icon": 89,
+   "gfs": 100
   },
   "2026-12-28T12": {
-   "ecmwf": 100,
-   "icon": 92,
-   "gfs": 33
+   "ecmwf": 22,
+   "icon": 86,
+   "gfs": 100
   },
   "2026-12-28T13": {
-   "ecmwf": 100,
-   "icon": 92,
-   "gfs": 68
+   "ecmwf": 40,
+   "icon": 91,
+   "gfs": 100
   },
   "2026-12-28T14": {
-   "ecmwf": 100,
-   "icon": 93,
-   "gfs": 100
-  },
-  "2026-12-28T15": {
-   "ecmwf": 100,
-   "icon": 93,
-   "gfs": 100
-  },
-  "2026-12-28T16": {
-   "ecmwf": 100,
+   "ecmwf": 63,
    "icon": 95,
    "gfs": 100
   },
+  "2026-12-28T15": {
+   "ecmwf": 81,
+   "icon": 100,
+   "gfs": 100
+  },
+  "2026-12-28T16": {
+   "ecmwf": 90,
+   "icon": 97,
+   "gfs": 100
+  },
   "2026-12-28T17": {
-   "ecmwf": 100,
-   "icon": 98,
+   "ecmwf": 95,
+   "icon": 93,
    "gfs": 100
   },
   "2026-12-28T18": {
-   "ecmwf": 100,
-   "icon": 100,
+   "ecmwf": 98,
+   "icon": 90,
    "gfs": 100
   },
   "2026-12-28T19": {
    "ecmwf": 100,
-   "icon": 100,
+   "icon": 92,
    "gfs": 100
   },
   "2026-12-28T20": {
    "ecmwf": 100,
-   "icon": 100,
+   "icon": 94,
    "gfs": 100
   },
   "2026-12-28T21": {
    "ecmwf": 100,
-   "icon": 100,
+   "icon": 96,
    "gfs": 100
   },
   "2026-12-28T22": {
-   "ecmwf": 100,
-   "icon": 100,
+   "ecmwf": 98,
+   "icon": 91,
    "gfs": 100
   },
   "2026-12-28T23": {
-   "ecmwf": 100,
-   "icon": 100,
-   "gfs": 85
+   "ecmwf": 94,
+   "icon": 86,
+   "gfs": 100
   }
  }
 }
